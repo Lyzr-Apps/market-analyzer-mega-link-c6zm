@@ -1,0 +1,144 @@
+{
+  "agent_name": "Market Research Coordinator",
+  "agent_id": "699934cb317f68b98913d91b",
+  "description": "Coordinates the three research sub-agents, routes the user's research brief to each specialist, and aggregates their outputs into a unified strategic report delivered to the user",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_summary": "string",
+    "competitor_analysis": [
+      {
+        "competitor_name": "string",
+        "social_media": "string",
+        "pricing_strategy": "string",
+        "product_offerings": "string",
+        "market_positioning": "string",
+        "strengths": "string",
+        "weaknesses": "string"
+      }
+    ],
+    "market_overview": {
+      "market_size": "string",
+      "growth_statistics": "string",
+      "key_trends": [
+        {
+          "trend_name": "string",
+          "description": "string",
+          "impact": "string"
+        }
+      ],
+      "emerging_opportunities": "string",
+      "demographics": "string"
+    },
+    "swot": {
+      "strengths": [
+        "string"
+      ],
+      "weaknesses": [
+        "string"
+      ],
+      "opportunities": [
+        "string"
+      ],
+      "threats": [
+        "string"
+      ]
+    },
+    "recommendations": [
+      {
+        "title": "string",
+        "description": "string",
+        "priority": "string"
+      }
+    ],
+    "roadmap": [
+      {
+        "phase": "string",
+        "timeline": "string",
+        "milestones": [
+          "string"
+        ]
+      }
+    ],
+    "kpis": [
+      {
+        "metric": "string",
+        "target": "string",
+        "measurement": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "executive_summary": "sample string",
+    "competitor_analysis": [
+      {
+        "competitor_name": "sample string",
+        "social_media": "sample string",
+        "pricing_strategy": "sample string",
+        "product_offerings": "sample string",
+        "market_positioning": "sample string",
+        "strengths": "sample string",
+        "weaknesses": "sample string"
+      }
+    ],
+    "market_overview": {
+      "market_size": "sample string",
+      "growth_statistics": "sample string",
+      "key_trends": [
+        {
+          "trend_name": "sample string",
+          "description": "sample string",
+          "impact": "sample string"
+        }
+      ],
+      "emerging_opportunities": "sample string",
+      "demographics": "sample string"
+    },
+    "swot": {
+      "strengths": [
+        "sample string"
+      ],
+      "weaknesses": [
+        "sample string"
+      ],
+      "opportunities": [
+        "sample string"
+      ],
+      "threats": [
+        "sample string"
+      ]
+    },
+    "recommendations": [
+      {
+        "title": "sample string",
+        "description": "sample string",
+        "priority": "sample string"
+      }
+    ],
+    "roadmap": [
+      {
+        "phase": "sample string",
+        "timeline": "sample string",
+        "milestones": [
+          "sample string"
+        ]
+      }
+    ],
+    "kpis": [
+      {
+        "metric": "sample string",
+        "target": "sample string",
+        "measurement": "sample string"
+      }
+    ]
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

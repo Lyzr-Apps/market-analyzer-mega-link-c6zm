@@ -1,0 +1,21 @@
+{
+  "agents": {
+    "market_research_coordinator": {
+      "agent_id": "699934cb317f68b98913d91b",
+      "type": "manager",
+      "file_output": true
+    },
+    "competitor_intelligence_agent": {
+      "agent_id": "699934b5317f68b98913d919",
+      "type": "sub-agent"
+    },
+    "market_trends_agent": {
+      "agent_id": "699934b5938bc0103dbe0b1a",
+      "type": "sub-agent"
+    },
+    "strategy_synthesis_agent": {
+      "agent_id": "699934b55d02b31774efd8fe",
+      "type": "sub-agent"
+    }
+  }
+}
